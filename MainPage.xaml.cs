@@ -85,7 +85,7 @@ namespace BriefTaube
             }
        }
 
-       //Обрабочик кнопки отправки(Пока имени файла)
+       //Обрабочик кнопки отправки(Пока что имени файла)
        private async void OnSendNameClicked(object? sender, EventArgs e)
        {
             var file = _selectedFile;
